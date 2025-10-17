@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>CapybaraNET.WEB</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 255, 255);
+    color:rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+}
+header {
+    background: linear-gradient(135deg, #00aeff, #00f2ff);
+    
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1200px;
+    margin: 0 auto; 
+    padding: 0 20px;
+}
+.logo1 {
+    
+    display: flex;
+    text-align: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width: 300px;
+    margin-right: 20px;
+}
+.logo1 img {
+    border-radius: 50%;
+    width: 150px;
+    margin-right: 20px;
+}
+.g {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-left: 20px;
+}
+.container1 {
+    min-height: 100%;
+            text-align: center;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            max-width: 400px;
+            margin: 20px auto; 
+        }
+        .m {
+            color: rgb(255, 255, 255);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(-50px);
+            animation: appear 2s forwards;
+            margin-bottom: 20px;
+        }
+        .w {
+            color: rgb(0, 0, 0);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(-50px);
+            animation: appear 2s forwards;
+            margin-bottom: 20px;
+        }
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+.g::after {
+  width: 0;
+  transition: 0.3s;
+}
+.g:hover:after {
+  width: 100%;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 0;
+    background: white;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+button {
+    background-color: aqua;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+.ad-container {
+    width: 300px; 
+    float: right; /* Плавающий элемент вправо */
+    padding: 20px;
+    background-color: #f0f0f0; 
+    border: 1px solid #ccc; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+.ad-container1 {
+    width: 300px; 
+    margin-left: 20px;
+    padding: 20px;
+    background-color: #f0f0f0; 
+    border: 1px solid #ccc; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+.img {
+            width: 250px; 
+            border-radius: 15px; 
+            opacity: 0;
+            animation: imageFadeIn 2s forwards;
+            display: block; 
+            margin: 20px auto; 
+        }
+
+        @keyframes imageFadeIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+.container2 {
+    min-height: 100%;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 400px;
+    margin: 20px auto; 
+    float: right;
+}
+.im {
+    margin-left: 20px;
+     width: 250px; 
+            border-radius: 15px; 
+            opacity: 0;
+            animation: imageFadeIn 2s forwards;
+            display: block; 
+            margin: 20px auto; 
+
+}
+
+.text-center {
+    text-align: center;
+}
+.h1 {
+            color: #000000;
+            margin-bottom: 10px;
+        }
+#console {
+            border: 2px solid #0f0;
+            padding: 15px;
+            min-height: 300px;
+            white-space: pre-wrap;
+            overflow-y: auto;
+        }
+        #input {
+            background: transparent;
+            border: none;
+            color: #0f0;
+            font-family: inherit;
+            font-size: 16px;
+            outline: none;
+            width: 100%;
+        }
+        .prompt {
+            color: #0ff;
+        }
+    #consol {
+            border: 2px solid #0f0;
+            padding: 15px;
+            min-height: 300px;
+            white-space: pre-wrap;
+            overflow-y: auto;
+        }
+        #inpu {
+            background: transparent;
+            border: none;
+            color: #0f0;
+            font-family: inherit;
+            font-size: 16px;
+            outline: none;
+            width: 100%;
+        }
+        input[type="text"] {
+            width: 300px;
+            padding: 10px;
+            margin-right: 10px;
+        }
+        input[type="submit"] {
+            padding: 10px 20px;
+        }
+        .results {
+            margin-top: 20px;
+        }
+        .result-item {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+            cursor: pointer; /* Указатель при наведении */
+        }
+        a {
+  outline: none;
+  text-decoration: none;
+  padding: 2px 1px 0;
+}
+
+a:link {
+  color: #265301;
+}
+
+a:visited {
+  color: #437a16;
+}
+
+a:focus {
+  border-bottom: 1px solid;
+  background: #bae498;
+}
+
+a:hover {
+  border-bottom: 1px solid;
+  background: #cdfeaa;
+}
+
+a:active {
+  background: #265301;
+  color: #cdfeaa;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo1">
+            <img src="https://capybaraabcnet.github.io/Tamagochi-Capybara/photo_5228854488398422188_c.jpg" class="logo1"> 
+            <h1 class="m">CapybaraNET.WEB</h1>
+        </div>
+    </header>
+
+    <h1 class="w">Проекты и игры</h1>
+    <p class="w">Тут вы можете увидеть мои игры и проекты</p>
+    <img src="https://i.ytimg.com/vi/P0xRlAjeo9w/maxresdefault.jpg" class="img">
+    
+    
+    <div class="container1">
+        <h2 class="w">Навигация по сайту</h2>
+        <a href="/">Главная страница</a>
+        <a href="/m">Статьи</a>
+        <a href="/game">Проекты и игры</a>
+        <a href="/prikol">Разные приколюхи</a>
+        <a href="/abc">Про создателя сайта</a>
+    </div>   
+    
+    <div class="container1">
+        <h2 class="w">Навигация по странице</h2>
+        <a href="#game">Все игры и проекты</a>
+        <a href="#thegame">Дополнительные игры</a>
+        <a href="#bott">CapybaraABC.NET bot (Бот)</a>
+    </div>
+
+    <div class="container1">
+        <h2 class="w" id="game">Сборники сайтов</h2>
+        <div>
+            <a href="https://capybaraabcnet.github.io/The-Capybara-Show/">The Capybara Show</a>
+        </div>
+        <h2 class="w">Игры</h2>
+        <div>
+            <a href="https://capybaraabcnet.github.io/CapybaraLife---1.0/">CapybaraLife|</a>
+            <a href="https://capybaraabcnet.github.io/-Cool-car-1.0/ ">Cool-car-game|</a>
+            <a href="https://capybaraabcnet.github.io/IT-School/">IT School|</a>
+            <a href="https://capybaraabcnet.github.io/MathCapybaraGame/">MathCapybaraGame|</a>
+            <a href="https://capybaraabcnet.github.io/Create-Websites-inc./">Create-Websites-inc.|</a>
+            <a href="https://capybaraabcnet.github.io/Sport-Game/">Sport-Game|</a>
+            <a href="https://capybaraabcnet.github.io/-apybara-Games/">Capybara-Games|</a>
+            <a href="https://capybaraabcnet.github.io/TheWorldClick---1.1/">TheWorldClick|</a>
+            <a href="https://capybaraabcnet.github.io/Tamagochi-Capybara/">Tamagochi-Capybara|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraPassworld/">CapybaraPassworld|</a>
+        </div>
+
+        <h2 class="w">Сайты</h2>
+        <div>
+            <a href="https://capybaraabcnet.github.io/CapybaraNET---2.3/">CapybaraNET|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraHackProg-City---1.2/">CapybaraHackProgCity|</a>
+            <a href="https://capybaraabcnet.github.io/TGP-ABC/">TGP-ABC|</a>
+            <a href="https://capybaraabcnet.github.io/Capybara-City---1.2/">Capybara-City|</a>
+            <a href="https://capybaraabcnet.github.io/LoveProg/">LoveProg|</a>
+            <a href="https://capybaraabcnet.github.io/CyberSiteWorld---1.2/ ">CyberSiteWorld|</a>
+            <a href="https://capybaraabcnet.github.io/TacsNET---1.3/">TacsNET|</a>
+            <a href="https://capybaraabcnet.github.io/The-beautiful-Pomeranian-1.5/">The-beautiful-Pomeranian|</a>
+            <a href="https://capybaraabcnet.github.io/WebCorgi-1.0/">WebCorgi|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraShop/">CapybaraShop|</a>
+            <a href="https://capybaraabcnet.github.io/AudioWorld/">AudioWorld|</a>
+            <a href="https://capybaraabcnet.github.io/The-Animals/">The-Animals|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraOS-web/">CapybaraABC.OS|</a>
+            <a href="https://capybaraabcnet.github.io/virtual-keyboard-3/">virtual-keyboard|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraABC.NET-Blog/">CapybaraABC.NET-Blog|</a>
+            <a href="https://capybaraabcnet.github.io/TheMath/">TheMath</a>
+        </div>
+
+        <h2 class="w">Боты</h2>
+        <div>
+            <a href="https://capybaraabcnet.github.io/CapybaraChat---by-CapybaraABC.NET/">CapybaraChat|</a>
+            <a href="https://capybaraabcnet.github.io/Newton_bot/">Newton_bot|</a>
+            <a href="https://capybaraabcnet.github.io/CapybaraSmart/">CapybaraSmart</a>
+        </div>
+
+    </div>
+
+    <h2 class="w" id="thegame">Дополнительные игры</h2>
+    <h3 class="w">The Business World (Мир бизнеса)</h3>
+    <div class="container1">
+        <h3 class="h1">The Business World</h3>
+        <h3 class="h1" id="money">250$</h3>
+        <h4 class="h1" id="h">Привет! Ты бизнесмен, и ты владеешь заводом, развивайся и зарабатывай деньги!</h4>
+        <p></p>
+        <div>
+            <button onclick="zavvod()">Улучшить завод (350$)</button>
+            <p></p>
+            <button onclick="newZavod()">Построить новый завод (600$)</button>
+        </div>
+        <div>
+            <p></p>
+            <button onclick="razZavod()">Развивать завод (500$)</button>
+            <p></p>
+            <button onclick="newWork()">Нанять нового рабочего (250$)</button>
+            <p></p>
+            <button onclick="workk()">Работать</button>
+        </div>
+        <div>
+            <p></p>
+            <button onclick="GameStartttt()">Начать игру</button>
+        </div>
+    </div>
+    
+    <h3 class="w">CapybaraNET.WEB Quiz (Викторина CapybaraNET.WEB)</h3>
+    <div class="container1">
+        <h3 class="h1">CapybaraNET.WEB Quiz</h3>
+        <h3 class="w">🧠</h3>
+        <div id="console"></div>
+        <input type="text" id="input" placeholder="Введите ответ...">
+    </div>
+
+    <div class="container1">
+        <h2 class="w" id="bott">CapybaraABC.NET Bot</h2>
+        <h3>Привет! CapybaraABC.NET bot - Это крутой голосовой бот, чтобы посмотреть как пользоваться им читайте</h3>
+        <a href="/i" target="_blank">Здесь</a>
+        <button id="start-button">Начать разговор</button>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        let money = 250;
+        let h = "";
+        let mm = false;
+        var maxx = false; 
+        var max = 5;
+        var click = 0;
+        let c = false;
+        var www = 0;
+        var ww = 0;
+        let ff = false;
+        var w = 0;
+        let vfv = false;
+        var wwww = 0;
+        let GameStarttt = false
+
+        function GameStartttt() {
+            GameStarttt = true;
+            alert("Игра началась!");
+            setInterval(() => {
+                money = Math.max(0, money + 1);
+                update();
+            
+            }, 1000);
+        }
+
+        function update() {
+            document.getElementById('money').textContent = money;
+            document.getElementById('h').textContent = h;
+        }
+
+        function zavvod() {
+            if (money >= 350) {
+                money -= 350;
+                h = "- 350$, у вас теперь обновился завод";
+                document.getElementById('h').textContent = h;
+                document.getElementById('money').textContent = money;
+                mm = true;
+                ww += 1;
+                hff();
+            }
+            else {
+                h = "вам не хватило денег(";
+                document.getElementById("h").textContent = h;
+            }
+        }
+
+        function hff() {
+            if (mm) {
+                setInterval(() => {
+                    money = Math.max(0, money + 1 * ww);
+                    update();
+                }, 3000);
+            }
+        }
+
+        function newZavod() {
+            if (money >= 600) {
+                money -= 600;
+                h = "-600$, новый завод построен";
+                c = true;
+                www += 1;
+                hdh();
+                
+            }
+            else {
+                h = "Вам не хватает денег(";
+                update();
+            }
+            update();
+        }
+
+        function hdh() {
+            if (c) {
+                setInterval(() => {
+                    money = Math.max(0, money + 2 * www);
+                    update();
+                }, 1000);
+            }
+        }
+
+        function razZavod() {
+            if (money >= 500) {
+                money -= 500;
+                h = "-500$, вы улучшили завод завод";
+                ff = true;
+                w += 1;
+                ggfd();
+            }
+            else {
+                h = "Вам не хватает денег(";
+                update();
+            }
+            update();
+        }
+
+        function ggfd() {
+            if (ff) {
+                setInterval(() => {
+                    money = Math.max(0, money + 1 * w);
+                    update();
+                }, 3000);
+            }
+        }
+
+        function newWork() {
+            if (money >= 250) {
+                money -= 250;
+                h = "-250$, вы наняли рабочего";
+                vfv = true;
+                wwww += 1;
+                uy();
+            }
+            else {
+                h = "Вам не хватает денег(";
+                update();
+            }
+            update();
+        }
+
+        function uy() {
+            if (vfv) {
+                setInterval(() => {
+                    money = Math.max(0, money + 1 * wwww);
+                    update();
+                }, 3000);
+            }
+        }
+
+        function workk() {
+            if (maxx) {
+                h = "Вы можете работать только через 15 секунд!";
+                update();
+                return;
+            }
+            if (click < max) {
+                money += 5;
+                h = "+5$";
+                click++;
+                update();
+
+                if (click === max) {
+                    startFal();
+                }
+            }
+            else {
+                h = "Вы исчерпали все попытки!";
+                update();
+            }
+            update();
+
+        }
+        function startFal() {
+            click = 0;
+            maxx = true;
+            update();
+            setTimeout(function() {
+                maxx = false;
+                click = 0;
+                h = "Вы можете теперь работать";
+                update();
+            }, 15000);
+        }
+
+
+        
+
+
+        const consoleEl = document.getElementById('console');
+        const inputEl = document.getElementById('input');
+        
+        let quizStart = 'start';
+
+        function log(message) {
+            consoleEl.textContent += `\n> ${message}`; 
+            consoleEl.scrollTop = consoleEl.scrollHeight;
+        }
+        function handleInput(event) {
+            if (event.key === 'Enter') {
+                const userInput = inputEl.value.trim();
+                inputEl.value = '';
+                processCommand(userInput);
+            }
+        }
+        
+        function processCommand(command) {
+            switch (quizStart) {
+                case "start":
+                    if (command === "Ватикан") {
+                        log("Это правильный ответ! Теперь второй вопрос: Какой самый высокий водопад в мире?");
+                        log("1.Анхель");
+                        log('2.Нил');
+                        log("3.Балкал");
+                        log("4.Саркырама");
+                        quizStart = 'vodopad'; 
+                    } else if (command === "Лихтенштейн") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Монако") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Канада") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Вы видимо не правильно написали, напишите ещё раз");
+                    }
+                    break;
+
+                case "vodopad":
+                    if (command === "Анхель") {
+                        log("Правильно! Сколько будет 55*8?")
+                        quizStart = "55";
+                    } 
+                    else if (command === "Нил") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Балкал") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Саркырама") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Вы видимо не правильно написали, напишите ещё раз");
+                    }
+                    break;
+                case "55":
+                    if (command === "440") {
+                        log("Это правильный ответ, новый вопрос:Какая планета находится ближе всего к Солнцу?");
+                        log("1.Земля");
+                        log("2.Сатурн");
+                        log("3.Венера");
+                        log("4.Меркурий");
+                        quizStart = "planeta";
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "planeta":
+                    if (command === "Меркурий") {
+                        log("Правильно! В какой стране находится гора Эверест?");
+                        log("1.Россия");
+                        log("2.Непал");
+                        log("3.Индия");
+                        log("4.Египет");
+                        quizStart = "Ne";
+                    }
+                    else if (command === "Венера") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Сатурн") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Земля") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "Ne":
+                    if (command === "Непал") {
+                        log("Правильно!  Кто был первым президентом США?");
+                        log("1.Вашингтон");
+                        log("2.Трамп");
+                        log("3.Байден");
+                        log("4.Джордж Буш");
+                        quizStart = "USA";
+                    }
+                    else if (command === "Россия") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Индия") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Египет") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "USA":
+                    if (command === "Вашингтон") {
+                        log("Правильно! В каком году распался Советский Союз?");
+                        log('1.1996');
+                        log('2.1990');
+                        log('3.1991');
+                        log("4.1995");
+                        quizStart = "1991";
+
+                    }
+                    else if (command === "Трамп") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Байден") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "Джордж Буш") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "1991":
+                    if (command === "1991") {
+                        log("Правильно! Кто написал картину 'Мона Лиза'?");
+                        log("1.Рафаэль");
+                        log("2.Леонардо Да Винчи");
+                        log('3.Микеланджело');
+                        log("4.Шишкин");
+                        quizStart = "raf";
+                    }
+                    else if (command === "1990") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "1995") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else if (command === "1996") {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "raf":
+                    if (command === "Леонардо Да Винчи") {
+                        log("Правильно! Какое имя у создателя Диснея?");
+                        log("1.Джимми");
+                        log("2.Майк");
+                        log("3.Джесси");
+                        log("4.Уолт");
+                        quizStart = "wolt";
+                    }
+                    else if (["Рафаэль", "Микеланджело", "Шишкин"].includes(command)) {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case "wolt":
+                    if (command === "Уолт") {
+                        log("Правильно! Игра Закончена");
+                    }
+                    else if (["Майк", "Джесси", "Джимми"].includes(command)) {
+                        restartGame();
+                        log("Game over! Это неправильный ответ. Игра перезапустилась, отвечай на этот вопрос");
+                    }
+                    else {
+                        log("Видимо вы не правильно написали, попробуйте ещё");
+                    }
+                    break;
+                case undefined:
+                    log("Вы видимо не правильно написали, напишите ещё раз");
+            }
+        }
+        
+        inputEl.addEventListener('keydown', handleInput);
+        restartGame();
+
+        function restartGame() {
+            quizStart = 'start';
+            consoleEl.textContent = '';
+            log("Приветствуем вас в викторине от CapybaraNET.WEB, и мы начинаем");
+            log("Самая маленькая страна это:");
+            log("1. Лихтенштейн");
+            log("2. Ватикан");
+            log("3. Монако");
+            log("4. Канада");
+        }
+
+        const outputT = document.getElementById('output');
+    const startB = document.getElementById('start-button');
+    
+    if (!startB || !outputT) {
+        alert("Некорректная разметка страницы!");
+    }
+
+    if (!('webkitSpeechRecognition' in window)) {
+        outputT.innerHTML = "Ваш браузер не поддерживает webkitSpeechRecognition!";
+    } else {
+        const razp = new webkitSpeechRecognition();
+        razp.continuous = false;
+        razp.interimResults = false;
+        razp.lang = 'ru-RU';
+
+        razp.onstart = function () {
+            outputT.innerHTML = "Говорите...";
+        };
+
+        razp.onresult = function (event) {
+            const transcript = event.results[0][0].transcript;
+            outputT.innerHTML = "Вы сказали: " + transcript;
+            respond(transcript);
+        };
+
+        razp.onerror = function (event) {
+            outputT.innerHTML = "Ошибка распознавания: " + event.error;
+        };
+
+        razp.onend = function () {
+            outputT.innerHTML = "Слушание завершено.";
+        };
+
+        startB.onclick = function () {
+            razp.start();
+        };
+    }
+
+    let hfd = false;
+
+    function respond(transcript) {
+        let response = '';
+        if (transcript.includes('привет')) {
+            response = "Привет! Я Капибара АБЦ точка НЕТ Бот! С чем я могу помочь?";
+        }
+        else if (transcript.includes('Привет')) {
+            response = "Привет! Я Капибара АБЦ точка НЕТ Бот! С чем я могу помочь?";
+        }
+        else if (transcript.includes('Как дела?')) {
+            response = "Всё хорошо, а у тебя?";
+        }
+        else if (transcript.includes('как дела')) {
+            response = "Всё хорошо, а у тебя?";
+        }
+        else if (transcript.includes('Кто такие капибары?')) {
+            response = "Капибара (водосвинка) — полуводное травоядное млекопитающее из подсемейства водосвинковых. Латинское название — Hydrochoerus hydrochaeris — переводится как водяная свинья. Они красивые животные, чтобы побольше узнать о них посмотрите наш сайт КапибараНЕт (ссылка на вверху)";
+
+        }
+        else if (transcript.includes('кто такие капибары')) {
+            response = "Капибара (водосвинка) — полуводное травоядное млекопитающее из подсемейства водосвинковых. Латинское название — Hydrochoerus hydrochaeris — переводится как водяная свинья. Они красивые животные, чтобы побольше узнать о них посмотрите наш сайт КапибараНЕт (ссылка на вверху)";
+
+        }
+        else if (transcript.includes('Кто такой Пушкин?')) {
+            response = "Александр Пушкин — центральная фигура в истории русскоязычной литературы.";
+        }
+        else if (transcript.includes('Кто такой пушкин?')) {
+            response = "Александр Пушкин — центральная фигура в истории русскоязычной литературы.";
+        }
+        else if (transcript.includes('кто такой Пушкин')) {
+            response = "Александр Пушкин — центральная фигура в истории русскоязычной литературы.";
+        }
+        else if (transcript.includes('кто такой пушкин')) {
+            response = "Александр Пушкин — центральная фигура в истории русскоязычной литературы.";
+        }
+        else if (transcript.includes('Пока')) {
+            response = "Пока!";
+        }
+        else if (transcript.includes('пока')) {
+            response = "пока!";
+        }
+        else if (transcript.includes('Что ты умеешь делать?')) {
+            response = "Я умею отвечать на вопросы, задай мне вопрос из страницы 'Как пользоваться ботом'";
+        }
+        else if (transcript.includes('что ты умеешь делать')) {
+            response = "Я умею отвечать на вопросы, задай мне вопрос из страницы 'Как пользоваться ботом'";
+        }
+        else if (transcript.includes('расскажи анекдот')) {
+            response = "Колобок повесился";
+        }
+        else if (transcript.includes('Расскажи анекдот')) {
+            response = "Колобок повесился";
+        }
+        else if (transcript.includes('Какое сейчас время?')) {
+            response = `Текущее время: ${kazanskoyeTime}`;
+        }
+        else if (transcript.includes('какое сейчас время')) {
+            response = `Текущее время: ${kazanskoyeTime}`;
+        }
+        
+        else if (transcript.includes('Помоги мне расслабиться')) {
+            response = `Расслабление — это важная часть поддержания психического и физического здоровья. Вот несколько способов, которые могут помочь вам расслабиться:
+
+1. Дыхательные упражнения: Попробуйте глубокое дыхание. Вдохните медленно через нос на счет 4, задержите дыхание на 4 секунды, затем выдохните через рот на счет 4. Повторите несколько раз.
+
+2. Медитация: Найдите тихое место, закройте глаза и сосредоточьтесь на своем дыхании или используйте приложения для медитации, такие как Headspace или Calm.
+
+3. Прогулка на свежем воздухе: Прогулка по парку или в лесу может помочь очистить разум и снизить уровень стресса.
+
+4. Слушайте музыку: Включите любимую расслабляющую музыку или звуки природы.
+
+5. Чтение: Погрузитесь в хорошую книгу или статью, чтобы отвлечься от повседневных забот.
+
+6. Занятия спортом: Физическая активность, такая как йога, плавание или просто растяжка, может помочь снять напряжение.
+
+7. Творчество: Рисование, письмо, рукоделие или любое другое творческое занятие могут помочь отвлечься и расслабиться.
+
+8. Теплая ванна: Принятие теплой ванны с эфирными маслами или пеной может помочь расслабить мышцы и успокоить ум.
+
+9. Практика благодарности: Запишите три вещи, за которые вы благодарны. Это может помочь изменить ваше восприятие и улучшить настроение.
+
+10. Сон: Убедитесь, что вы достаточно спите. Качественный сон — ключ к хорошему самочувствию.
+
+Попробуйте разные методы и найдите то, что работает именно для вас!`;
+        }
+        else if (transcript.includes('помоги мне расслабиться')) {
+            response = `Расслабление — это важная часть поддержания психического и физического здоровья. Вот несколько способов, которые могут помочь вам расслабиться:
+
+1. Дыхательные упражнения: Попробуйте глубокое дыхание. Вдохните медленно через нос на счет 4, задержите дыхание на 4 секунды, затем выдохните через рот на счет 4. Повторите несколько раз.
+
+2. Медитация: Найдите тихое место, закройте глаза и сосредоточьтесь на своем дыхании или используйте приложения для медитации, такие как Headspace или Calm.
+
+3. Прогулка на свежем воздухе: Прогулка по парку или в лесу может помочь очистить разум и снизить уровень стресса.
+
+4. Слушайте музыку: Включите любимую расслабляющую музыку или звуки природы.
+
+5. Чтение: Погрузитесь в хорошую книгу или статью, чтобы отвлечься от повседневных забот.
+
+6. Занятия спортом: Физическая активность, такая как йога, плавание или просто растяжка, может помочь снять напряжение.
+
+7. Творчество: Рисование, письмо, рукоделие или любое другое творческое занятие могут помочь отвлечься и расслабиться.
+
+8. Теплая ванна: Принятие теплой ванны с эфирными маслами или пеной может помочь расслабить мышцы и успокоить ум.
+
+9. Практика благодарности: Запишите три вещи, за которые вы благодарны. Это может помочь изменить ваше восприятие и улучшить настроение.
+
+10. Сон: Убедитесь, что вы достаточно спите. Качественный сон — ключ к хорошему самочувствию.
+
+Попробуйте разные методы и найдите то, что работает именно для вас!`;
+        }
+    
+    else if (transcript.includes('Расскажи что-то интересное.')) {
+        response = "OK 1. Около 70% поверхности Земли покрыто водой, но только 2.5% из нее — пресная. 2. Слоны — единственные животные, которые не могут прыгать. 3. Первый электронный компьютер ENIAC весил около 30 тонн и занимал площадь в 167 квадратных метров. 4. В мире существует более 7000 языков, но около 90% людей говорят на менее чем 100 из них.";
+    }
+    else if (transcript.includes('расскажи что-то интересное.')) {
+        response = "OK 1. Около 70% поверхности Земли покрыто водой, но только 2.5% из нее — пресная. 2. Слоны — единственные животные, которые не могут прыгать. 3. Первый электронный компьютер ENIAC весил около 30 тонн и занимал площадь в 167 квадратных метров. 4. В мире существует более 7000 языков, но около 90% людей говорят на менее чем 100 из них.";
+    }
+    else if (transcript.includes('как провести время')) {
+        response = "Чтение книг, прогулка на свежем воздухе, занятия спортом, кулинарные эксперименты, просмотр фильмов, рисование, игры, изучение нового языка, посещение музеев, волонтерство.";
+    }
+    else if (transcript.includes('Как провести время')) {
+        response = "Чтение книг, прогулка на свежем воздухе, занятия спортом, кулинарные эксперименты, просмотр фильмов, рисование, игры, изучение нового языка, посещение музеев, волонтерство.";
+    }
+    else if (transcript.includes('в какие игры сыграть')) {
+        response = "Монополия, Диксит, Уно, Мафия, Among Us, Mario Kart, Фризби, Пейнтбол, Шахматы, Скрабл, Эскейп-румы, городские квесты, Импровизация, Сказочник.";
+    }
+    else if (transcript.includes('В какие игры сыграть?')) {
+        response = "Монополия, Диксит, Уно, Мафия, Among Us, Mario Kart, Фризби, Пейнтбол, Шахматы, Скрабл, Эскейп-румы, городские квесты, Импровизация, Сказочник.";
+    }
+    else if (transcript.includes('расскажи топ лайфаков в школе')) {
+        response = "1. Используйте цветные ручки для заметок; 2. Создайте расписание на неделю; 3. Учитесь с друзьями; 4. Скачайте приложения для заметок; 5. Практикуйте чтение по диагонали; 6. Используйте ассоциации для запоминания; 7. Создавайте карточки с вопросами; 8. Ведите здоровый образ жизни; 9. Делайте перерывы в учебе; 10. Задавайте вопросы учителям.";
+    }
+    else if (transcript.includes('Расскажи топ лайфаков в школе')) {
+        response = "1. Используйте цветные ручки для заметок; 2. Создайте расписание на неделю; 3. Учитесь с друзьями; 4. Скачайте приложения для заметок; 5. Практикуйте чтение по диагонали; 6. Используйте ассоциации для запоминания; 7. Создавайте карточки с вопросами; 8. Ведите здоровый образ жизни; 9. Делайте перерывы в учебе; 10. Задавайте вопросы учителям.";
+    }
+    else if (transcript.includes('скажи цитаты')) {
+        response = '1. "Не бойтесь делать шаги в неизвестность — именно там начинается ваше истинное развитие." 2. "Успех — это не конечная точка, а путь, который мы выбираем каждый день." 3. "Каждый день — это новая возможность стать лучше, чем вчера." 4. "Секрет успеха — это постоянство цели." 5. "Вы не можете изменить направление ветра, но можете настроить свои паруса." 6. "Трудности — это просто возможности в маске." 7. "Будьте тем изменением, которое хотите видеть в мире." 8. "Ваше время ограничено, не тратьте его, живя чужой жизнью."';
+    }
+    else if (transcript.includes('Скажи цитаты')) {
+        response = '1. "Не бойтесь делать шаги в неизвестность — именно там начинается ваше истинное развитие." 2. "Успех — это не конечная точка, а путь, который мы выбираем каждый день." 3. "Каждый день — это новая возможность стать лучше, чем вчера." 4. "Секрет успеха — это постоянство цели." 5. "Вы не можете изменить направление ветра, но можете настроить свои паруса." 6. "Трудности — это просто возможности в маске." 7. "Будьте тем изменением, которое хотите видеть в мире." 8. "Ваше время ограничено, не тратьте его, живя чужой жизнью."';
+    }
+    else if (transcript.includes('расскажи исторические факты')) {
+        response = "Древний Египет: Пирамиды Гизы — самые высокие структуры до 3,800 лет; Рим: акведуки до сих пор функционируют; Викинги: торговцы и мореплаватели; Французская революция (1789) — падение монархии; Гражданская война в США (1861-1865) — конфликт из-за рабства; Первая мировая война (1914-1918) — разрушительная война; Вторая мировая война (1939-1945) — самая масштабная война; Холодная война — противостояние США и СССР.";
+    }
+    else if (transcript.includes('Расскажи исторические факты')) {
+        response = "Древний Египет: Пирамиды Гизы — самые высокие структуры до 3,800 лет; Рим: акведуки до сих пор функционируют; Викинги: торговцы и мореплаватели; Французская революция (1789) — падение монархии; Гражданская война в США (1861-1865) — конфликт из-за рабства; Первая мировая война (1914-1918) — разрушительная война; Вторая мировая война (1939-1945) — самая масштабная война; Холодная война — противостояние США и СССР.";
+    }
+    else if (transcript.includes('расскажи интересное о животных')) {
+        response = "Слоны умные и имеют отличную память, осьминоги имеют три сердца и голубую кровь, пингвины не летают, но отлично плавают, кошки издают более 100 звуков, голубые киты — самые большие животные, летучие мыши используют эхолокацию, а фламинго получают розовый цвет от каротиноидов в пище.";
+    }
+    else if (transcript.includes('Расскажи интересное о животных')) {
+        response = "Слоны умные и имеют отличную память, осьминоги имеют три сердца и голубую кровь, пингвины не летают, но отлично плавают, кошки издают более 100 звуков, голубые киты — самые большие животные, летучие мыши используют эхолокацию, а фламинго получают розовый цвет от каротиноидов в пище.";
+    }
+    else if (transcript.includes('скажи что то на английском')) {
+        response = "this is the CapybaraABC.NET bot, a cool bot, I hope you like it, в переводе: это бот CapybaraChat, крутой бот, надеюсь вам понравится";
+    }
+    else if (transcript.includes('Скажи что то на английском')) {
+        response = "this is the CapybaraABC.NET bot, a cool bot, I hope you like it, в переводе: это бот CapybaraChat, крутой бот, надеюсь вам понравится";
+    }
+    else if (transcript.includes('расскажи про собак и капибар')) {
+        response = "Собаки — преданные и умные компаньоны человека, а капибары — миролюбивые и социальные грызуны, известные своей дружелюбной натурой и способностью ладить с другими животными.";
+    }
+    else if (transcript.includes('Расскажи про собак и капибар')) {
+        response = "Собаки — преданные и умные компаньоны человека, а капибары — миролюбивые и социальные грызуны, известные своей дружелюбной натурой и способностью ладить с другими животными.";
+    }
+    else if (transcript.includes('расскажи про успех')) {
+        response = "Успех — это достижение поставленных целей, которое приносит удовлетворение и радость.";
+    }
+    else if (transcript.includes('Расскажи про успех')) {
+        response = "Успех — это достижение поставленных целей, которое приносит удовлетворение и радость.";
+    }
+    else if (transcript.includes('расскажи про языки программирования')) {
+        response = "Языки программирования — это формальные системы, используемые для написания программ, которые управляют поведением компьютеров и выполняют различные задачи.";
+    }
+    else if (transcript.includes('Расскажи про языки программирования')) {
+        response = "Языки программирования — это формальные системы, используемые для написания программ, которые управляют поведением компьютеров и выполняют различные задачи.";
+    }
+
+
+        
+
+        else {
+            response = "Я не понял то что вы сказали, повторите ещё раз";
+
+        }
+
+        const utterance = new SpeechSynthesisUtterance(response);
+        window.speechSynthesis.speak(utterance);
+    }
+
+    const options = {
+        timeZone: 'Europe/Moscow',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+    };
+
+    const kazanskoyeTime = new Intl.DateTimeFormat('ru-RU', options).format(new Date());
+
+    
+    </script>
+    
+    <script src="/static/script.js"></script> 
+</body>
+</html>
